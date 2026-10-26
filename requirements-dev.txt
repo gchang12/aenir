@@ -1,15 +1,15 @@
 ## The following requirements were added by pip freeze:
--e git+https://github.com/gchang12/aenir.git@a77487884c98365ea6dfad8be104b2087fe49755#egg=aenir
+aenir==0.0.post1.dev1386
 cachetools==7.1.4
-certifi==2026.6.17
+certifi==2026.10.23
 cffi==2.0.0
 chardet==7.4.3
 charset-normalizer==3.4.7
 colorama==0.4.6
-cryptography
+cryptography==50.0.1
 distlib==0.4.3
 docutils==0.23
-filelock==3.29.4
+filelock==4.2.4
 id==1.6.1
 idna==3.18
 jaraco.classes==3.4.0
@@ -21,13 +21,13 @@ markdown-it-py==4.2.0
 mdurl==0.1.2
 more-itertools==11.1.0
 nh3==0.3.5
-packaging==26.2
+packaging==26.3
 platformdirs==4.10.0
 pluggy==1.6.0
 pycparser==3.0
 Pygments==2.20.0
 pyproject-api==1.10.1
-python-discovery==1.4.2
+python-discovery==1.6.4
 readme_renderer==45.0
 requests==2.34.2
 requests-toolbelt==1.0.0
@@ -37,5 +37,5 @@ SecretStorage==3.5.0
 tomli_w==1.2.0
 tox==4.55.1
 twine==6.2.0
-urllib3==2.7.0
-virtualenv==21.5.1
+urllib3==2.8.0
+virtualenv==21.14.13
