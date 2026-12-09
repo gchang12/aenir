@@ -9,7 +9,7 @@ colorama==0.4.6
 cryptography==50.0.1
 distlib==0.4.3
 docutils==0.23
-filelock==4.2.4
+filelock==4.4.1
 id==1.6.1
 idna==3.18
 jaraco.classes==3.4.0
